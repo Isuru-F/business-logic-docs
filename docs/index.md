@@ -2,7 +2,7 @@
 
 Auto-generated documentation extracted from source code.
 
-**Generated:** 2026-12-17T07:56:36.821Z
+**Generated:** 2026-12-18T07:33:07.067Z
 
 ## Overview
 
